@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin - FoodExpress</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">FoodExpress (Admin)</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="orders.html">Orders</a>
+      <a href="#" class="signout">Sign out</a>
+    </nav>
+  </header>
+
+  <!-- Dashboard -->
+  <section class="card">
+    <h2>Admin Dashboard</h2>
+    <div>Welcome, <span id="admin-name"></span></div>
+    <h3 style="margin-top:12px">Orders</h3>
+    <div id="admin-orders"></div>
+  </section>
+
+  <!-- Add Product Section -->
+  <section class="card" style="margin-top:12px">
+    <h3>Add Product</h3>
+    <form onsubmit="event.preventDefault(); addProduct(this);">
+      <div class="form-group">
+        <input class="input" name="name" placeholder="Product Name" required>
+      </div>
+      <div class="form-group">
+        <input class="input" type="number" name="price" placeholder="Price (₦)" required>
+      </div>
+      <div class="form-group">
+        <textarea class="input" name="desc" placeholder="Short Description" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="img" class="small">Upload Image:</label>
+        <input class="input" type="file" name="img" accept="image/*" required>
+      </div>
+      <div class="form-group">
+        <button class="btn" type="submit">Add Product</button>
+      </div>
+    </form>
+
+    <h4>Existing Products</h4>
+    <div id="product-list"></div>
+  </section>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+

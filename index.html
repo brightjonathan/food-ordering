@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoodExpress - Home</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">FoodExpress</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+      <a href="orders.html">Orders</a>
+      <a href="signin.html">Sign in</a>
+      <a href="admin.html">admin</a>
+    </nav>
+  </header>
+
+  <section class="card" style="margin-top:18px">
+    <h2>Welcome to FoodExpress</h2>
+    <p class="small">Order delicious meals and get them delivered quickly. Sign up to checkout.</p>
+    <div style="margin-top:12px">
+      <a class="btn" href="menu.html">Browse Menu</a>
+      <a class="btn ghost" href="signin.html">Sign in / Sign up</a>
+    </div>
+  </section>
+
+  <h3 style="margin-top:18px">Popular items</h3>
+  <div id="menu-container" class="grid"></div>
+
+  <div class="footer">Demo static site • Admin: admin@admin.com / admin123</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

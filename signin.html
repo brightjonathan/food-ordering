@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in - FoodExpress</title><link rel="stylesheet" href="styles.css"></head><body>
+<div class="container">
+  <header class="header">
+    <div class="brand">FoodExpress</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <section class="card">
+    <h2>Sign in</h2>
+    <form onsubmit="event.preventDefault(); signinUser(this);">
+      <div class="form-group"><label class="small">Email</label><input class="input" name="email" type="email" required></div>
+      <div class="form-group"><label class="small">Password</label><input class="input" name="password" type="password" required></div>
+      <div class="form-group"><button class="btn" type="submit">Sign in</button></div>
+    </form>
+    <hr>
+    <h3>Create an account</h3>
+    <form onsubmit="event.preventDefault(); signupUser(this);">
+      <div class="form-group"><label class="small">Full name</label><input class="input" name="name" required></div>
+      <div class="form-group"><label class="small">Email</label><input class="input" name="email" type="email" required></div>
+      <div class="form-group"><label class="small">Password</label><input class="input" name="password" type="password" required></div>
+      <div class="form-group"><button class="btn" type="submit">Sign up</button></div>
+    </form>
+    <div class="small">For admin access use admin@admin.com / admin123</div>
+  </section>
+</div>
+<script src="app.js"></script></body></html>
